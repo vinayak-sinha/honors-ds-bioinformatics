@@ -1,0 +1,41 @@
+sample_id,cell type,fraction,molecule
+GSM2667747,Human embryonic stem cells (hESC),Cytoplasm,Cytoplasmic RNA
+GSM2667748,Human embryonic stem cells (hESC),Nucleus,Nuclear RNA
+GSM2667749,Human embryonic stem cells (hESC),Monosome (80S),Monosomal RNA
+GSM2667750,Human embryonic stem cells (hESC),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667751,Human embryonic stem cells (hESC),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667752,Neural progenitor cells (NPC),Cytoplasm,Cytoplasmic RNA
+GSM2667753,Neural progenitor cells (NPC),Nucleus,Nuclear RNA
+GSM2667754,Neural progenitor cells (NPC),Monosome (80S),Monosomal RNA
+GSM2667755,Neural progenitor cells (NPC),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667756,Neural progenitor cells (NPC),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667757,Neural cultures (14 days),Cytoplasm,Cytoplasmic RNA
+GSM2667758,Neural cultures (14 days),Nucleus,Nuclear RNA
+GSM2667759,Neural cultures (14 days),Monosome (80S),Monosomal RNA
+GSM2667760,Neural cultures (14 days),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667761,Neural cultures (14 days),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667762,Human embryonic stem cells (hESC),Cytoplasm,Cytoplasmic RNA
+GSM2667763,Human embryonic stem cells (hESC),Nucleus,Nuclear RNA
+GSM2667764,Human embryonic stem cells (hESC),Monosome (80S),Monosomal RNA
+GSM2667765,Human embryonic stem cells (hESC),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667766,Human embryonic stem cells (hESC),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667767,Neural progenitor cells (NPC),Cytoplasm,Cytoplasmic RNA
+GSM2667768,Neural progenitor cells (NPC),Nucleus,Nuclear RNA
+GSM2667769,Neural progenitor cells (NPC),Monosome (80S),Monosomal RNA
+GSM2667770,Neural progenitor cells (NPC),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667771,Neural progenitor cells (NPC),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667772,Neural cultures (14 days),Cytoplasm,Cytoplasmic RNA
+GSM2667773,Neural cultures (14 days),Nucleus,Nuclear RNA
+GSM2667774,Neural cultures (14 days),Monosome (80S),Monosomal RNA
+GSM2667775,Neural cultures (14 days),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667776,Neural cultures (14 days),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667777,Neural cultures (50 days),Cytoplasm,Cytoplasmic RNA
+GSM2667778,Neural cultures (50 days),Nucleus,Nuclear RNA
+GSM2667779,Neural cultures (50 days),Monosome (80S),Monosomal RNA
+GSM2667780,Neural cultures (50 days),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667781,Neural cultures (50 days),High polysome (5-8+ ribosomes),Polysomal RNA
+GSM2667782,Neural cultures (50 days),Cytoplasm,Cytoplasmic RNA
+GSM2667783,Neural cultures (50 days),Nucleus,Nuclear RNA
+GSM2667784,Neural cultures (50 days),Monosome (80S),Monosomal RNA
+GSM2667785,Neural cultures (50 days),Low polysome (2-4 ribosomes),Polysomal RNA
+GSM2667786,Neural cultures (50 days),High polysome (5-8+ ribosomes),Polysomal RNA
