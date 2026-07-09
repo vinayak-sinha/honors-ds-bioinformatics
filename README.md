@@ -6,6 +6,7 @@ R-based data analysis project using gene expression datasets, metadata joins, ti
 
 Course: Honors Data Structures  
 School: The Harker School  
+Term: Fall 2025  
 
 Honors Data Structures covered object-oriented programming, data organization, and algorithmic problem solving. This project applies data-processing ideas to a bioinformatics dataset using R and tabular gene expression data.
 
